@@ -1,0 +1,10 @@
+
+[hidden],#header-menu-newsletter,#footer-middle-newsletter{display:none!important}#header-logo svg{width:clamp(112px,12vw,152px);height:auto;overflow:visible}#bb-preview-player{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);width:min(90vw,850px);max-height:90vh;overflow:auto;border:0;background:#13121a;color:white;padding:1rem}#bb-preview-player:not([open]){display:none}#bb-preview-player::backdrop{background:#12121cdd}#bb-preview-player img{display:block;width:100%;height:auto}#bb-preview-player a{display:inline-block;color:white;padding:1rem 0}#bb-preview-player form{text-align:right}#bb-preview-player button{color:white;background:none;font-size:2rem;border:0;cursor:pointer}#home-featured .project-list,#projects-main .project-list{padding-bottom:3rem}
+
+
+.bb-build-label{display:flex;align-items:center;justify-content:center;white-space:nowrap;flex:none;min-width:clamp(145px,20vw,320px);font-weight:500;font-size:clamp(1rem,2.7vw,3rem);letter-spacing:-.045em;padding:.45em .65em}
+#about-who-title-main-logo{overflow:visible}#about-who-title-main-logo image{opacity:var(--bb-about-main,1)}#about-who-title-left-2 image{opacity:var(--bb-about-inline,0)}
+
+#bb-preview-player{inset:0;margin:auto;transform:none;width:min(92vw,1220px);height:max-content;max-height:94vh;padding:clamp(10px,2vw,20px)}
+#bb-hopin-film{display:block;width:100%;height:auto;max-height:74vh;background:#16120f}
+.bb-film-footer{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:space-between}.bb-film-footer span{color:#ddd;font:12px Arial,sans-serif}
